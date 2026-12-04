@@ -104,7 +104,7 @@
 %----------------------------------------------------------------------------------------
 \needspace{3\baselineskip}
 \section{Profile}
-\cvitem{}{Backend-focused M.Sc. AI student with experience in enterprise application portfolio \mbox{governance}, web crawling, research computing, and data-intensive software systems. Strong interests include backend engineering, RAG/analytics pipelines, and practical machine learning.}
+\cvitem{}{M.Sc. AI student who builds LLM and RAG systems: the data pipeline, content dashboard, and evaluation behind KU's live student chatbot, and a bachelor's thesis on detecting LLM hallucinations. Also experienced in enterprise IT architecture, web crawling, and HPC research computing.}
 
 %----------------------------------------------------------------------------------------
 \section{Education}
@@ -128,9 +128,7 @@
 \item \textbf{Pipeline:} Checkpointed crawl, PDF, OCR, and dedup over about 39,000 pages and 8,300 PDFs with incremental, hash-aware AnythingLLM updates, run nightly.
 \item \textbf{Content dashboard:} Built a web dashboard with KU single sign-on where staff propose changes to the bot's content and an admin approves them before they go live.
 \item \textbf{Evaluation:} Built coverage audits and a 165-question test set with automatic scoring, used to tune retrieval settings and the system prompt.
-\item \textbf{Student research assistant:} Supported the Geography research group with HPC and research workflows on the FAU cluster (Linux/SLURM), including access setup, data transfer, execution support, and troubleshooting.
-\item \textbf{Documentation:} Wrote user-facing guidance for SSH access, remote execution, and cluster usage for non-technical researchers.
-\item \textbf{Conference website:} Developed and helped host and maintain the SampTA conference website, supporting updates and ongoing web operations.
+\item \textbf{Also:} HPC/SLURM support and user guides for the Geography research group on the FAU cluster, and the SampTA conference website.
 \end{itemize}}
 
 \cventry{08/2025--10/2025}{Data Science Intern}{\textsc{Kimball Electronics}}{Poland}{}{%
@@ -158,7 +156,8 @@
 
 \cventry{}{Detecting Hallucinations in Large Language Models Using Semantic Entropy \projectlink{https://github.com/D3prave/thesis}{Code}}{}{}{}{%
 \begin{itemize}
-\item Bachelor's thesis comparing semantic entropy with simpler uncertainty scores on three open LLMs.
+\item Bachelor's thesis. Reimplemented semantic entropy (Farquhar et al., Nature 2024) and compared it with simpler uncertainty scores on Mistral-7B and Llama-3.1 8B/70B, run with SLURM on the NHR@FAU clusters.
+\item Its advantage is clearest on sentence-length and biography answers, but depends on the entailment model, sampling temperature, and grading rule.
 \end{itemize}}
 
 \cventry{}{PageRank-Based Analysis of Scientific Papers \projectlink{https://github.com/D3prave/DataLab-PageRank}{Code}}{}{}{}{%
@@ -173,12 +172,6 @@
 \item Built a bilingual hotel booking platform with customer and admin flows for a bleisure-focused property concept.
 \item Implemented booking lifecycle, waitlist, stay-management, occupancy, and revenue dashboard flows.
 \item Used Next.js, React, TypeScript, Supabase, and PostgreSQL with row-level security.
-\end{itemize}}
-
-\cventry{}{Personal Portfolio Website \projectlink{https://jakub-wisniewski.com}{Live}\projectlink{https://github.com/D3prave/personal-portfolio}{Code}}{}{}{}{%
-\begin{itemize}
-\item Designed and built a responsive React/TypeScript/Vite portfolio for experience, projects, skills, and a downloadable CV.
-\item Structured reusable, content-driven components and sections for a polished developer-facing presentation.
 \end{itemize}}
 
 \cventry{}{KULTour \projectlink{https://github.com/D3prave/KULTour}{Code}}{Hackathon Winner (Best Open Source)}{}{}{%
